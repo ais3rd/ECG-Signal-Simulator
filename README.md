@@ -4,6 +4,9 @@ A Delphi VCL app that loads a recorded ECG from a CSV file and plays it back pag
 
 ![MIT-BIH record 100 in a 10-second window](screenshot.png)
 
+## Video
+- [Demo Video](https://drive.google.com/file/d/1OfnHYwo0qy6bsCd6jm2vk6RC_3PsipOg/view?usp=drive_link)
+
 ## Features
 - **Cari Data ECG** loads `.csv` ECG data sampled at **360 Hz**, the MIT-BIH Arrhythmia Database format exported from PhysioNet
 - Reads the total sample count from the last row and shows the recording length in seconds
